@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZAF'S ACTU — THE WORLD. ONE VIEW.</title>
+<meta name="description" content="ZAF'S ACTU : plateforme de veille d'actualités et de tendances mondiales, multilingue, transparente sur ses sources.">
+<meta name="theme-color" content="#14181f">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#/" aria-label="ZAF'S ACTU">
+      <span class="logo">Z</span>
+      <span><strong>ZAF'S ACTU</strong><small>THE WORLD. ONE VIEW.</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navigation principale"></nav>
+    <div class="tools">
+      <label class="sr" for="lang" data-i18n="language">Langue</label>
+      <select id="lang"><option value="fr">FR</option><option value="en">EN</option><option value="mg">MG</option></select>
+      <a class="bell" href="#/notifications" id="bell" aria-label="Notifications">🔔<span id="badge" hidden>0</span></a>
+    </div>
+  </div>
+  <div class="demo" role="note" id="demoBar"></div>
+</header>
+
+<main id="main" tabindex="-1"></main>
+
+<nav class="tabbar" id="tabbar" aria-label="Navigation mobile"></nav>
+
+<footer class="foot">
+  <p>© 2026 ZAF'S ACTU. All rights reserved. · Founder / Creator : ZAFISOA Dilhan Jean Reyna</p>
+  <p><a href="#/about" data-i18n="nav_about">À propos</a> · <a href="#/status" data-i18n="nav_status">Sources</a></p>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlgTitle"></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="i18n.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

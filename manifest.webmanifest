@@ -1,0 +1,13 @@
+{
+  "name": "ZAF'S ACTU",
+  "short_name": "ZAF'S ACTU",
+  "description": "THE WORLD. ONE VIEW.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14181f",
+  "theme_color": "#14181f",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
